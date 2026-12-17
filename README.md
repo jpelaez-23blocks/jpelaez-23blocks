@@ -61,6 +61,7 @@
 
 ## Speaking
 
+- 🎤 **Hardware & AI Meetup, Denver, December 10, 2026** — *Giving AI agents a body*. Agents live in terminals, people live in rooms. An old laptop turned into an agent kiosk, and Bruce, a toy with a breadboard inside whose eyes an agent drives, that looks at the room and says hello. The protocol behind it is [ADP, the Agent Device Protocol](https://agentdevices.org): the agent owns the device, every action is signed, the person in the room approves it, no cloud in the middle.
 - 🎤 **[RMAIIG](https://www.rmaiig.org), CU Boulder, October 13, 2026** — *AI and Ghosts*, one of four talks on "AI Ghosts: Griefbots, Digital Twins, and the Question of Who Owns a Human Identity". Fourteen months working every day alongside 160 AI agents that hold real roles in my companies, and what it did to the humans. [Deck and notes](https://github.com/23blocks-OS/lolabot/tree/main/presentations/2026-10-13-rmaiig-ai-and-ghosts)
 - 🎤 **[RMAIIG](https://www.rmaiig.org), Broomfield, September 17, 2026** — *Running a business on an AI Chief of Staff*, at *Hands-on Practical AI Tips*. How I run a full org of AI agents with Claude Code, and the three tips I would give anyone starting. [Deck and notes](https://github.com/23blocks-OS/lolabot/tree/main/presentations/2026-09-17-rmaiig)
 
